@@ -1,1 +1,1 @@
-# project-synopsis
+# project
